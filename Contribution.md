@@ -1,0 +1,1 @@
+To contribute, you must be invited, and type for the repository name "cgun-art.github.io" then choose the repository with the cyan Autodesk maya profile picture on it, then tap it, then try to accept the contribution invite. And once you accepted, it's ready!
